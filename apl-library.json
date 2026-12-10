@@ -3,7 +3,7 @@
  "package": "clize",
  "version": "1.0.0",
  "title": "مكتبة clize للغة APL",
- "description": "مكتبة clize للغة APL. كلمات عربية للغة APL تلف حزمة clize.",
+ "description": "تحويل الدوال إلى واجهات طرفية بأسماء عربية: تزيين الوسائط وتطبيق أعلامها.",
  "entry": "clize_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
